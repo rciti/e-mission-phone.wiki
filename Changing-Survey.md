@@ -19,7 +19,7 @@ You can simply convert survey the json with [xform-transformer](https://github.c
 
 1. Put jour json inside `./www/json` [directory](https://github.com/e-mission/e-mission-phone/tree/rk-unsw/www/json).
 2. Open `./www/js/survey/enketo-survey.js`
-3. Search for the definition of `initConfirmSurvey` function.
+3. Search for `initConfirmSurvey` function definition.
 4. edit `form_location` value to `json/<your-file>.json`
 
 ## 4. Publish your survey
