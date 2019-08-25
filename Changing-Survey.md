@@ -18,7 +18,7 @@ You can simply convert survey the json with [xform-transformer](https://github.c
 ## 3. Configure the app to use the json-formatted survey
 
 1. Checkout `rk-unsw` branch!
-2. Put jour json inside `./www/json` [directory](https://github.com/e-mission/e-mission-phone/tree/rk-unsw/www/json).
+2. Put your json inside `./www/json` [directory](https://github.com/e-mission/e-mission-phone/tree/rk-unsw/www/json).
 3. Open `./www/js/survey/enketo-survey.js`
 4. Search for `initConfirmSurvey` function definition.
 5. edit `form_location` value to `json/<your-file>.json`
