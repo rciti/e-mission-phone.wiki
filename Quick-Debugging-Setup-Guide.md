@@ -136,7 +136,13 @@ docker run -d \
   --mount type=bind,source="$(pwd)"/seed_model.json,target=/usr/src/app/seed_model.json,readonly \
   atton16/e-mission-server:latest
 ```
-Notes: we use pre-built `atton16/e-mission-server:latest` image.
+Notes:
+1. we use pre-built `atton16/e-mission-server:latest` image.
+2. Cleanup
+   ```bash
+   docker rm -f ems-server
+   docker rmi atton16/e-mission-server:latest
+   ```
 
 # Setup our Android Virtual Device (AVD)
 1. Start your AVD from Android Studio
