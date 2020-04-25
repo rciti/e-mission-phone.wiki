@@ -160,5 +160,10 @@ Notes:
 3. Connect
 
 # Debugging
-
-To debug the app, checkout the `e-mission-phone` log for debugging.
+1. You can checkout the `e-mission-phone` log for debugging.
+2. You can also attach Chrome Inspector to the app as well for detail debugging.
+   1. `adb start-server`
+   2. Open Chrome
+   3. Type in `chrome://inspect`
+   4. You should see `e-mission developer app` show up
+   5. Click `inspect`
