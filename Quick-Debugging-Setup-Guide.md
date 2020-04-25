@@ -10,7 +10,7 @@ Right new we have 5 branches that is belong to us:
 
 All 4 branches are identical except user registration metadata which is embeded in `www/intro.js`.
 
-This helps us track 4 type of participants.
+This helps us track 4 group of participants.
 
 # Before we begin
 We need the following tools:
@@ -25,7 +25,7 @@ Please take note on your workstation's IP Address:
 
 This example use `192.168.1.42`.
 
-# Setting up our environment
+# Start e-mission-phone
 For quick debugging setup guide following instructions:
 1. Install dependencies
    ```bash
